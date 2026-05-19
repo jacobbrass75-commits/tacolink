@@ -149,3 +149,13 @@
 - What failed: Nothing in this checkpoint.
 - Next checkpoint: Commit all staged source/docs/schema files and push `main` to `git@github.com:jacobbrass75-commits/tacolink.git`.
 - Assumptions: `.env.local` remains local-only and should be rotated/restricted before production.
+
+## 2026-05-19 10:45:52 EDT
+
+- What changed: Committed the repository and pushed `main` to `git@github.com:jacobbrass75-commits/tacolink.git`.
+- Files changed: `BUILD_LOG.md`.
+- Tests/checks run: `git commit -m "Build TacoTech LA prospecting MVP"`, `git remote add origin git@github.com:jacobbrass75-commits/tacolink.git`, `git push -u origin main`.
+- What passed: Root commit was created and `main` was pushed to GitHub with upstream tracking.
+- What failed: Nothing in this checkpoint.
+- Next checkpoint: Push this final build-log checkpoint, then rotate/restrict the temporary Google key and configure live Supabase credentials when ready.
+- Assumptions: The pushed repo intentionally excludes `.env.local`; live keys remain local only.
